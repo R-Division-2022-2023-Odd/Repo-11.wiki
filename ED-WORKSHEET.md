@@ -8,8 +8,15 @@ SI NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 06|does the machine is automatic ot manual?|it should be automatic|yes|   |    |
 07|what is the budget of the project?|within 5000|     |yes|    |
 08|should the model be mechatronic?|yes|   | yes|    |
-09|what other feautures are expected?|the polanet should be rotate in its axis as well asaround the sun|   |    |yes|
+09|what other feautures are expected?|the planet should be rotate in its axis as well asaround the sun|   |    |yes|
 10|should device be shiny or luminous?|yes it can be either|yes|    |    |
-11|specific elementsrequoired to be added?|along with solar system we will add infoemation about galaxies,gravity etc|  |  |yes|
+11|specific elements required to be added?|along with solar system we will add information about galaxies,gravity etc|  |  |yes|
 12|what is the total number of the planets?|08 planets|  |yes|   |
-13|distance between planets from the sun?|distance of the planet from the sun
+13|distance between planets from the sun?|distance of the planet from the sun should not exceed 150cm|   |yes|    |
+14|what is the colour of the background?|black|yes|   |     |
+15|colour of each planet?|mars-red brown and blue grey ;   venus -brown and grey|yes|    |     |
+   |                    |      |mercury-grey;   jupiter-brown orange|    |    ||       |       |   
+    |                    |     |earth-blue,brown and blue grey;  uranus-blue green|     |     |     |
+    |               |       |saturn-golden brown and blue grey;   neptune-blue |     |      |     |   
+ 
+  
