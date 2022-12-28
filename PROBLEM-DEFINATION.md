@@ -24,13 +24,25 @@ SI NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 <!--StartFragment-->
 
 STEP 01:prepare a list of design objectives
---
-Serves as a educational model
-01)The model should be fixed.
-02)It should be user friendly
-03)The model should be automatic
-04)It should be child safe
+|SI NO|OBJECTIVES|
+|-----|-----------|
+01|Serves as a educational model|
+02|The model should be fixed|
+03|It should be user friendly|
+04|The model should be automatic|
+05|It should be child safe|
 
 <!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+Problem definition version 1.1:-
+--
+Design a model,that serves as educational model,should be a user friendly can be luminous ,should be user friendly, can be luminous, which should be fixed , child safe and This model should be automatic.
+
+<table role="table" style="box-sizing: border-box; border-spacing: 0px; border-collapse: collapse; margin-top: 0px; margin-bottom: 16px; display: block; width: max-content; max-width: 100%; overflow: auto; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><thead style="box-sizing: border-box;"><tr style="box-sizing: border-box; background-color: var(--color-canvas-default); border-top: 1px solid var(--color-border-muted);"><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
