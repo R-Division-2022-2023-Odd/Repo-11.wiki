@@ -85,3 +85,16 @@ step1 prepare a list of design functions
 </p><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+Problem definition version 1.3:-
+--
+Design a model that serves as education model which should be child safe ,automatic,  which should be rotatory ,should be user friendly,
+the volume of the project should be less than 150cubic centimeter weight should be 2-3 kilogram model should be completed within 90 days ,budget of model should be within 5000 rupees. Which accepts user input allows which select the pattern from list and select the direction and speed and allows the selected pattern with its speed and direction.
+
+<!--EndFragment-->
+</body>
+</html>
