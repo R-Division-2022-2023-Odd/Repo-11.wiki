@@ -16,7 +16,7 @@ SI NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 14|what is the colour of the background?|black|yes|   |     |
 15|colour of each planet?|mars-red brown and blue grey ;   venus -brown and grey|yes|    |     |
    |                    |      |mercury-grey;   jupiter-brown orange|    |    ||       |       |   
-    |                    |     |earth-blue,brown and blue grey;  uranus-blue green|     |     |     |
-    |               |       |saturn-golden brown and blue grey;   neptune-blue |     |      |     |   
+   |                    |     |earth-blue,brown and blue grey;  uranus-blue green|     |      |     
+   |                    |     |saturn-golden brown and blue grey;   neptune-blue |     |      |        
  
   
