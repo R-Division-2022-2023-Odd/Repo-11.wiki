@@ -63,3 +63,25 @@ step 2:prepare a list of design constraints
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+Problem definition version 1.2 :-
+--
+Design a model that severs as education project which should be automatic , childsafe, luminous, and should be rotatory and user friendly.The volume of project should be less than 150cubic-cm and weight should be 2-3 kilogram , model should be completed within 90 days , the budget of model should be within 5000 rupees.
+
+<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+Identifying the clients functions
+
+step1 prepare a list of design functions
+|SI NO.| FUNCTIONS|
+|--------|--------|
+01|Accept user input| 
+02|Revolution and Rotation|
+03| Direction and speed selection|
+04| show the selected pattern with its speed and direction|
+</p><!--EndFragment-->
+</body>
+</html>
