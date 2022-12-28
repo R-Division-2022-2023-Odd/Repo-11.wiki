@@ -41,8 +41,25 @@ STEP 01:prepare a list of design objectives
 
 Problem definition version 1.1:-
 --
-Design a model,that serves as educational model,should be a user friendly can be luminous ,should be user friendly, can be luminous, which should be fixed , child safe and This model should be automatic.
+Design a model,that serves as educational model,should be a user friendly ,should be user friendly, which should be fixed , child safe and This model should be automatic.
 
 <table role="table" style="box-sizing: border-box; border-spacing: 0px; border-collapse: collapse; margin-top: 0px; margin-bottom: 16px; display: block; width: max-content; max-width: 100%; overflow: auto; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><thead style="box-sizing: border-box;"><tr style="box-sizing: border-box; background-color: var(--color-canvas-default); border-top: 1px solid var(--color-border-muted);"><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+Identifying Cleints Constraints  .
+
+step 2:prepare a list of design constraints
+|SI NO.|CONSTRAINTS|
+|-------|----------|
+01|The volume of model should be - less than 150cubic cm|
+02|The weight of the model should be  2 - 3 kg|
+03|The model should be completed within 90 days|
+04|The budget of the model should be within Rs 5000|
+
+<!--EndFragment-->
 </body>
 </html>
