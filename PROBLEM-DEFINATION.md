@@ -19,4 +19,18 @@ SI NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
    |                    |     |earth-blue,brown and blue grey;  uranus-blue green|     |      |     
    |                    |     |saturn-golden brown and blue grey;   neptune-blue |     |      |        
  
-  
+  <html>
+<body>
+<!--StartFragment-->
+
+STEP 01:prepare a list of design objectives
+--
+Serves as a educational model
+01)The model should be fixed.
+02)It should be user friendly
+03)The model should be automatic
+04)It should be child safe
+
+<!--EndFragment-->
+</body>
+</html>
