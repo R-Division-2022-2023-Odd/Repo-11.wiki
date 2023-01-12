@@ -5,13 +5,17 @@
 |2|Ease of use|              
 |3|Probability|                  
 |4|Use of standard parts|
+|5|semiautomatic|
+|6|portable|
 ## 6.2 Pugh chart
 |  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
 |---------------------|-----------|----------|----------|----------|----------|
 | Safety | 
 | Ease of use |
 | Probability |
-| use of standard parts |
+| Use of standard parts |
+| Semiautomatic|
+| Portable|
 | cost |
 | score(+)|
 | score(-)|
@@ -23,21 +27,29 @@
 | |Ease of use|
 | |Probability|
 | |Use of standard parts |
+| |Semiautomatic|
+| |Portable|
 | |cost|
 |2|Safety|
 | |Ease of use|
 | |Probability|
 | |Use of standard parts |
+| |Semiautomatic|
+| |Portable|
 | |cost|
 |3|Safety|
 | |Ease of use|
 | |Probability|
 | |Use of standard parts |
+| |Semiautomatic|
+| |Portable|
 | |cost|
 |4|Safety|
 | |Ease of use|
 | |Probability|
 | |Use of standard parts |
+| |Semiautomatic|
+| |Portable|
 | |cost|
 ## 6.4 Selected design
 ## 6.5 Function clustering
