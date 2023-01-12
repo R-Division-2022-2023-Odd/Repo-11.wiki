@@ -1,0 +1,52 @@
+## 6.1 ASSIGN WEIGHTS TO THE OBJECTIVES
+| SL NO |  OBJECTIVES  | WEIGHTS |
+|-------|--------------|---------|
+|1|Safety|                 
+|2|Ease of use|              
+|3|Probability|                  
+|4|Use of standard parts|
+## 6.2 PUGH CHART
+|  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
+|---------------------|-----------|----------|----------|----------|----------|
+| Safety | 
+| Ease of use |
+| Probability |
+| use of standard parts |
+| cost |
+| score(+)|
+| score(-)|
+| Total |
+## 6.3 Justification for scores given
+| Design | Objective | Score alloted | justification for the score |
+|--------|-----------|---------------|-----------------------------|
+|1|Safety|
+| |Ease of use|
+| |Probability|
+| |Use of standard parts |
+| |cost|
+|2|Safety|
+| |Ease of use|
+| |Probability|
+| |Use of standard parts |
+| |cost|
+|3|Safety|
+| |Ease of use|
+| |Probability|
+| |Use of standard parts |
+| |cost|
+|4|Safety|
+| |Ease of use|
+| |Probability|
+| |Use of standard parts |
+| |cost|
+## 6.4 Selected design
+## 6.5 Function clustering
+## Subsystem list
+|SL NO|Subsystems|
+|-----|----------|
+|1|
+|2|
+|3|
+|4|
+## 6.6 Subsystem interaction
+|
