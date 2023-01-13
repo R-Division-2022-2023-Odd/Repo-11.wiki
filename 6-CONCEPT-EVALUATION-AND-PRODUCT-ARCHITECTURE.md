@@ -10,16 +10,16 @@
 ## 6.2 Pugh chart
 |  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
 |---------------------|-----------|----------|----------|----------|----------|
-| Safety |                  7     |   0      |     +    |   -      | Datum   |
-| Ease of use |             6     |   --     |     -    |     +    | Datum   |
-| User friendly |           4     |  --      |    +     |  0       | Datum   |
-| Use of standard parts |   8     |   +      |  --      |   +      | Datum   | 
-| Semiautomatic|            5     |    +     |  -       |     +    | Datum   |
-| Portable|                 2     |   --     |    +     |     +    | Datum   |
-| cost |                    3     |    --    |  -       |    +     | Datum   |
-| score(+)|
-| score(-)|
-| Total |
+| Safety |                  7     |   +    |     -  |   ++    | Datum   |
+| Ease of use |             6     |   +   |     +   |     0   | Datum   |
+| User friendly |           4     |  0    |        +     |  +     | Datum   |
+| Use of standard parts |   8     |   +   |    --      |   +      | Datum   | 
+| Semiautomatic|            5     |    -   |  -       |     +    | Datum   |
+| Portable|                 2     |   --     |    -    |     --   | Datum   |
+| cost |                    3     |    -   | +       |    -   | Datum   |
+| score(+)|                       |    21    |    13   |      31  |
+| score(-)|                       |      12  |    30   |       7   |
+| Total |                         |      9   |    -17  |       24  |
 ## 6.3 Justification for scores given
 | Design | Objective | Score alloted | justification for the score |
 |--------|-----------|---------------|-----------------------------|
