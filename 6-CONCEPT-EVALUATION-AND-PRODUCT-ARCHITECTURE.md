@@ -23,8 +23,8 @@
 ## 6.3 Justification for scores given
 | Design | Objective | Score alloted | justification for the score |
 |--------|-----------|---------------|-----------------------------|
-|1|Safety|
-| |Ease of use|         
+|1|Safety|           | 07            |
+| |Ease of use|      |    
 | |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
