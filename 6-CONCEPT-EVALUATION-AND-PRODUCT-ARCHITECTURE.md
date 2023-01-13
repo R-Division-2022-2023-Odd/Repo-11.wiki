@@ -2,21 +2,21 @@
 | SL NO |  OBJECTIVES  | WEIGHTS |
 |-------|--------------|---------|
 |1|Safety| 07 |               
-|2|Ease of use|05 |              
+|2|Ease of use|06 |              
 |3|User friendly| 04 |                 
 |4|Use of standard parts|08|
-|5|semiautomatic| 06 |
+|5|semiautomatic| 05 |
 |6|portable| 02 |
 ## 6.2 Pugh chart
 |  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
 |---------------------|-----------|----------|----------|----------|----------|
-| Safety | 
-| Ease of use |
-| User friendly |
-| Use of standard parts |
-| Semiautomatic|
-| Portable|
-| cost |
+| Safety |                  7                                        Datum
+| Ease of use |             6                                        Datum
+| User friendly |           4                                        Datum
+| Use of standard parts |   8                                        Datum
+| Semiautomatic|            5                                        Datum
+| Portable|                 2                                        Datum
+| cost |                    3                                        Datum
 | score(+)|
 | score(-)|
 | Total |
@@ -24,7 +24,7 @@
 | Design | Objective | Score alloted | justification for the score |
 |--------|-----------|---------------|-----------------------------|
 |1|Safety|
-| |Ease of use|
+| |Ease of use|         
 | |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
