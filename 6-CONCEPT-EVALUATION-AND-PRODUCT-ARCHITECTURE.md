@@ -3,7 +3,7 @@
 |-------|--------------|---------|
 |1|Safety| 07 |               
 |2|Ease of use|05 |              
-|3|Probability| 04 |                 
+|3|User friendly| 04 |                 
 |4|Use of standard parts|08|
 |5|semiautomatic| 06 |
 |6|portable| 02 |
@@ -12,7 +12,7 @@
 |---------------------|-----------|----------|----------|----------|----------|
 | Safety | 
 | Ease of use |
-| Probability |
+| User friendly |
 | Use of standard parts |
 | Semiautomatic|
 | Portable|
@@ -25,28 +25,28 @@
 |--------|-----------|---------------|-----------------------------|
 |1|Safety|
 | |Ease of use|
-| |Probability|
+| |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
 | |Portable|
 | |cost|
 |2|Safety|
 | |Ease of use|
-| |Probability|
+| |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
 | |Portable|
 | |cost|
 |3|Safety|
 | |Ease of use|
-| |Probability|
+| |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
 | |Portable|
 | |cost|
 |4|Safety|
 | |Ease of use|
-| |Probability|
+| |User friendly|
 | |Use of standard parts |
 | |Semiautomatic|
 | |Portable|
