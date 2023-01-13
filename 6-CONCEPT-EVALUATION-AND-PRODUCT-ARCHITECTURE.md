@@ -1,12 +1,12 @@
 ## 6.1 Assign weights to the objectives
 | SL NO |  OBJECTIVES  | WEIGHTS |
 |-------|--------------|---------|
-|1|Safety|                 
-|2|Ease of use|              
-|3|Probability|                  
-|4|Use of standard parts|
-|5|semiautomatic|
-|6|portable|
+|1|Safety| 07 |               
+|2|Ease of use|05 |              
+|3|Probability| 04 |                 
+|4|Use of standard parts|08|
+|5|semiautomatic| 06 |
+|6|portable| 02 |
 ## 6.2 Pugh chart
 |  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
 |---------------------|-----------|----------|----------|----------|----------|
