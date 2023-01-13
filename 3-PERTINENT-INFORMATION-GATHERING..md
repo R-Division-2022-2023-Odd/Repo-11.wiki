@@ -6,3 +6,5 @@
 |03|Lego-powered submarine|pressure sensor,neodymium magnet,lego rechargeable battery box 9v,voltage regulator,lid seal,tape silicon spray|Servo motor,lego propeller 3 blade,drone propeller|the submarine propel themselves forward through the water using propellers,water is pumped into the ballest tanks to replace the air|https://youtu.be/KLEH8RJsYgI|
 |04|edu river water cleaning boat|resistors,battery,diodes,light emitting diode|DC motors,bullet bike air filter,DC motor speed controller,soldering machine|It runs with a motor powered propeller that uses air thrust to push the boat forward|https://youtu.be/YqVLwI2-YiI|
 
+
+https://www.youtube.com/watch?v=GXaa-V1mBFk
