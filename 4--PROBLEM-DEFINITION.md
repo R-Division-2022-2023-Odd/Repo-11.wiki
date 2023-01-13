@@ -1,20 +1,20 @@
 SI NO|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 |----|-----|-----|-------|----|-----|
 01|What is the purpose of the model?|TO understand the relative position and motion of the planets around the sun|yes|   |    |
-02|what should be the size of the model?|less than 5 feet|    |yes|    |
-03|should model is portable or fixed?|it should be fixed|yes|   |    |
-04|what is the maximum weight of the model?|2-3 kilograms|   |yes|   |
-05|what is the maximum time needed for the project?|90 days|   |yes|  |
-06|does the machine is automatic ot manual?|it should be automatic|yes|   |    |
-07|what is the budget of the project?|within 5000|     |yes|    |
-08|should the model be mechatronic?|yes|   | yes|    |
-09|what other feautures are expected?|the planet should be rotate in its axis as well asaround the sun|   |    |yes|
-10|should device be shiny or luminous?|yes it can be either|yes|    |    |
-11|specific elements required to be added?|along with solar system we will add information about galaxies,gravity etc|  |  |yes|
-12|what is the total number of the planets?|08 planets|  |yes|   |
-13|distance between planets from the sun?|distance of the planet from the sun should not exceed 150cm|   |yes|    |
-14|what is the colour of the background?|black|yes|   |     |
-15|colour of each planet?|mars-red brown and blue grey ;   venus -brown and grey|yes|    |     |
+02|What should be the size of the model?|less than 5 feet|    |yes|    |
+03|Should model is portable or fixed?|it should be fixed|yes|   |    |
+04|What is the maximum weight of the model?|2-3 kilograms|   |yes|   |
+05|What is the maximum time needed for the project?|90 days|   |yes|  |
+06|Does the machine is automatic ot manual?|it should be automatic|yes|   |    |
+07|What is the budget of the project?|within 5000|     |yes|    |
+08|Should the model be mechatronic?|yes|   | yes|    |
+09|What other feautures are expected?|the planet should be rotate in its axis as well asaround the sun|   |    |yes|
+10|Should device be shiny or luminous?|yes it can be either|yes|    |    |
+11|Specific elements required to be added?|along with solar system we will add information about galaxies,gravity etc|  |  |yes|
+12|What is the total number of the planets?|08 planets|  |yes|   |
+13|Distance between planets from the sun?|distance of the planet from the sun should not exceed 150cm|   |yes|    |
+14|What is the colour of the background?|black|yes|   |     |
+15|Colour of each planet?|mars-red brown and blue grey ;   venus -brown and grey|yes|    |     |
    |                    |      |mercury-grey;   jupiter-brown orange|    |    ||       |       |   
    |                    |     |earth-blue,brown and blue grey;  uranus-blue green|     |      |     
    |                    |     |saturn-golden brown and blue grey;   neptune-blue |     |      |        
@@ -52,7 +52,7 @@ Design a model,that serves as educational model,should be a user friendly ,shoul
 
 Identifying Cleints Constraints  .
 
-step 2:prepare a list of design constraints
+STEP 2:Prepare a list of design constraints
 |SI NO.|CONSTRAINTS|
 |-------|----------|
 01|The volume of model should be - less than 150cubic cm|
@@ -75,7 +75,7 @@ Design a model that severs as education project which should be automatic , chil
 <p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
 Identifying the clients functions
 
-step1 prepare a list of design functions
+STEP:03 Prepare a list of design functions
 |SI NO.| FUNCTIONS|
 |--------|--------|
 01|Accept user input| 
