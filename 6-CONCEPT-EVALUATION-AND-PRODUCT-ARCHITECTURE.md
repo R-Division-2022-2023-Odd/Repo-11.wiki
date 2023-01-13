@@ -10,7 +10,7 @@
 ## 6.2 Pugh chart
 |  Design Objectives  |  weights  | Design 1 | Design 2 | Design 3 | Design 4 |
 |---------------------|-----------|----------|----------|----------|----------|
-| Safety |                  7     |           |          |           | Datum   |
+| Safety |                  7     |          |          |          | Datum   |
 | Ease of use |             6     |          |          |          | Datum   |
 | User friendly |           4     |          |          |          | Datum   |
 | Use of standard parts |   8     |          |          |          | Datum   | 
