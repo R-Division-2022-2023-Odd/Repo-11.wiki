@@ -52,6 +52,7 @@
 | |Portable               |      -4       |Because of materials used is of metals it is not possible to make it portable.  |  
 | |cost                   |      -6       |Because of materials used of metals it cost high.                               |
 ## 6.4 Selected design
+![IMG-20230114-WA0003](https://user-images.githubusercontent.com/120176374/212459229-518158e8-caa2-4d42-ab81-caf3e63415e7.jpg)
 ## 6.5 Function clustering
 ## Subsystem list
 |SL NO|Subsystems|
