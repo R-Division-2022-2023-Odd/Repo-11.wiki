@@ -64,7 +64,7 @@
 |3|Planetary unit|
 ## 6.6 Subsystem interaction
 ###  Subsystem 1
-|Motor unit|Rotatary unit unit |Planetary unit |
+|Motor unit|Rotatary unit |Planetary unit |
 |-------------|--------------|---------------|
 |Material interaction| No | No |
 |Spatial interaction|Yes | No|
