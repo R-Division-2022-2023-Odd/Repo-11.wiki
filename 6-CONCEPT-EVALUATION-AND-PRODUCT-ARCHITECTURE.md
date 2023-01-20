@@ -60,27 +60,27 @@
 |SL NO|Subsystems|
 |-----|----------|
 |1|Motor unit|
-|2|Orbitary unit|
+|2|Rotatary unit|
 |3|Planetary unit|
 ## 6.6 Subsystem interaction
 ###  Subsystem 1
-|Motor unit|Orbitary unit |Planetary unit |
+|Motor unit|Rotatary unit unit |Planetary unit |
 |-------------|--------------|---------------|
 |Material interaction| No | No |
-|Special interaction|Yes | No|
+|Spatial interaction|Yes | No|
 |Energy interaction|Yes | No|
 |Data interaction|No|No|
 ###  Subsystem 2
-|Orbitary unit|Motor unit |Planetary unit |
+|Rotatary unit|Motor unit |Planetary unit |
 |-------------|-----------|---------------|
 |Material interaction|No | No|
-|Special interaction| Yes|Yes|
+|Spatial interaction| Yes|Yes|
 |Energy interaction|Yes |No |
 |Data interaction|No|No|
 ###  Subsystem 3
-|Planetary unit|Motor unit |Orbitary unit |
+|Planetary unit|Motor unit |Rotatary unit |
 |--------------|-----------|--------------|
 |Material interaction |No | No|
-|Special interaction|No | Yes|
+|Spatial interaction|No | Yes|
 |Energy interaction| No|No |
 |Data interaction|No|No|
