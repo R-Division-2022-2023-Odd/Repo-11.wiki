@@ -59,7 +59,24 @@
 |-----|----------|
 |1|
 |2|
-|3|
+|3|Rotating unit|
 |4|
 ## 6.6 Subsystem interaction
-|
+
+|Interaction| | |
+|-----------|-|-|
+|Spatial|  |  |
+|Data| | |
+|Material| | |
+
+|Interaction| | |
+|-----------|-|-|
+|Spatial| | |
+|Data| | |
+|Material| | |
+
+|Interaction| | |
+|-----------|-|-|
+|Spatial| | |
+|Data| | |
+|Material| | |
