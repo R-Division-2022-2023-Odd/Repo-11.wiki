@@ -57,26 +57,28 @@
 ## Subsystem list
 |SL NO|Subsystems|
 |-----|----------|
-|1|
-|2|
-|3|Rotating unit|
-|4|
+|1|Motor unit|
+|2|Orbitary unit|
+|3|Planetary unit|
 ## 6.6 Subsystem interaction
-
-|Interaction| | |
-|-----------|-|-|
-|Spatial|  |  |
-|Data| | |
-|Material| | |
-
-|Interaction| | |
-|-----------|-|-|
-|Spatial| | |
-|Data| | |
-|Material| | |
-
-|Interaction| | |
-|-----------|-|-|
-|Spatial| | |
-|Data| | |
-|Material| | |
+###  Subsystem 1
+|Motor unit|Orbitary unit |Planetary unit |
+|-------------|--------------|---------------|
+|Material interaction| No | No |
+|Special interaction|Yes | No|
+|Energy interaction|Yes | No|
+|Data interaction|No|No|
+###  Subsystem 2
+|Orbitary unit|Motor unit |Planetary unit |
+|-------------|-----------|---------------|
+|Material interaction|No | No|
+|Special interaction| Yes|Yes|
+|Energy interaction|Yes |No |
+|Data interaction|No|No|
+###  Subsystem 3
+|Planetary unit|Motor unit |Orbitary unit |
+|--------------|-----------|--------------|
+|Material interaction |No | No|
+|Special interaction|No | Yes|
+|Energy interaction| No|No |
+|Data interaction|No|No|
