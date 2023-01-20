@@ -54,6 +54,8 @@
 ## 6.4 Selected design
 ![IMG-20230114-WA0003](https://user-images.githubusercontent.com/120176374/212459229-518158e8-caa2-4d42-ab81-caf3e63415e7.jpg)
 ## 6.5 Function clustering
+![Screenshot (12)](https://user-images.githubusercontent.com/120176374/213673081-237e99b9-c8b3-4d2a-bb83-fc6be55d984f.png)
+
 ## Subsystem list
 |SL NO|Subsystems|
 |-----|----------|
