@@ -9,3 +9,12 @@
 
 
 # 7.3 : FLOWCHART
+
+
+# 7.4: Bill of materials
+|Sl no|COMPONENTS|DESCRIPTION|QUANTITY|PRICE|
+|-----|----------|-----------|--------|-----|
+|01|Arduino Mega 2560|--|1|        |
+|02|BreadBoard|Half size|1|         |
+|03|DC Motor|          |8|       |
+|04|
