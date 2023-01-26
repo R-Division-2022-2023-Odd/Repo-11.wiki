@@ -9,6 +9,9 @@
 
 
 # 7.3 : FLOWCHART
+![folwchart 1](https://user-images.githubusercontent.com/120178602/214919324-a3ebc9e0-c0e0-4013-88c0-0bcb95dec528.png)
+
+
 
 
 # 7.4: Bill of materials
