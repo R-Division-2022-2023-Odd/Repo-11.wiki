@@ -15,8 +15,15 @@
 # 7.4: Bill of materials
 |Sl no|COMPONENTS|DESCRIPTION|QUANTITY|PRICE|
 |-----|----------|-----------|--------|-----|
-|01|Arduino Mega 2560|--|1|        |
-|02|BreadBoard|Half size|1|         |
-|03|DC Motor|          |8|       |
-|04|Plastic balls|Different size & colour|9|  |
+|01|Arduino Mega 2560|--|01|        |
+|02|BreadBoard|Half size|01|         |
+|03|DC Motor|          |08|       |
+|04|Plastic balls|Different size & colour|09|  |
 |05|Internal gears|
+|06|Acrylic sheet|
+|07|Foam sheet|
+|08|Nut,bolts|
+|09|Zero Bulb|
+|09|Adaptor|  5v-12v| 01| 
+|10|Wooden rod |18CM long| 01|
+|11|Aluminimum rod|
