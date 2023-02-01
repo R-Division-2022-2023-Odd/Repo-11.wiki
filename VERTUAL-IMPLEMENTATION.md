@@ -27,7 +27,8 @@
 
 
 # 7.3 : FLOWCHART
-![Screenshot (14)](https://user-images.githubusercontent.com/120176374/215138226-549eb18d-3999-4efe-897c-5b36bbfe9bb2.png)
+![Screenshot (16)](https://user-images.githubusercontent.com/120176374/216080679-5cee48c4-b760-466e-a593-40ae58d3aa3b.png)
+
 
 
 # 7.4: Bill of materials
@@ -36,12 +37,14 @@
 |01|Arduino Mega 2560|--|01|      1900  |
 |02|BreadBoard|Half size|01|     80    |
 |03|DC Motor|          |08|       |
-|04|Plastic balls|Different size & colour|09|  |
+|04|Plastic balls|Different size & colour|08|  |
 |05|Internal gears|
-|06|Acrylic sheet|    |01|  |
+|06|Acrylic sheet|    | |  |
 |07|Foam sheet|
 |08|Nut,bolts|
 |09|Zero Bulb|  |01|25|
-|09|Adaptor|  12v| 01|  290 |
-|10|Wooden rod |18CM long| 01|100|
+|09|Adaptor|  | 01|  |
+|10|Wooden rod |18CM long| 01||
 |11|Aluminimum rod|   |08|250|
+|12|On off switch|
+|13|wire cutter|  |1|
