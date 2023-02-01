@@ -9,6 +9,9 @@
 ![Screenshot (44)](https://user-images.githubusercontent.com/120176547/216074527-16ce0e86-40da-4cf9-a633-307c33d77f4a.png)
 # Earth
 ![Screenshot (45)](https://user-images.githubusercontent.com/120176547/216074171-d22c1055-9be7-4344-b8d8-dd2f9bc15188.png)
+# Venus
+![Screenshot (46)](https://user-images.githubusercontent.com/120176547/216077632-5bb35059-ca0f-466c-9e62-dfa8d44265cc.png)
+
 ## TOTAL ASSEMBLED MODEL
 ![Screenshot (39)](https://user-images.githubusercontent.com/120176547/216076454-09a772a9-c304-42fa-84b0-2c4eee257f46.png)
 ![Screenshot (40)](https://user-images.githubusercontent.com/120176547/216076514-6922ec93-8400-4c50-b060-0a3017849b89.png)
