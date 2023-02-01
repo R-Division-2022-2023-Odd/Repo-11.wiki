@@ -2,6 +2,11 @@
 # 7.1 : 3D MODELING
 
 
+
+![Screenshot (39)](https://user-images.githubusercontent.com/120176547/216069575-d715aeab-1442-46dd-89ae-e50cbc430aac.png)
+
+
+
 # 7.2 : CIRCUIT DIAGRAM 
 
 ![CIRCUIT DIGRAM](https://user-images.githubusercontent.com/120178602/214366211-219d14e9-0ebd-4a88-9eac-e61926411ae9.png)
