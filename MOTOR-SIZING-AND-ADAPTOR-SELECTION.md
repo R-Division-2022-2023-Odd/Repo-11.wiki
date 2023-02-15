@@ -45,6 +45,6 @@ Motor size = 60 RPM.
 ## Adaptor selection
 For each DC motor current rating = 300 mA
 to run our model we need a DC motor,hence the current rating is 300mA.
-If we consider factor of safety 1.2,it will be of 720mA at 12V voltage.
+If we consider factor of safety 1.2,it will be of 720mA at 12V.
 
 
