@@ -10,3 +10,8 @@
 # SPRINT VIDEOS
 ## SPRINT 1
 
+https://user-images.githubusercontent.com/120176374/226162616-60f225d4-c415-4e53-893a-7819193dec1c.mp4
+
+## SPRINT 2
+
+
